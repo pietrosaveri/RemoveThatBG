@@ -8,7 +8,15 @@
 RemoveThatBG!
 
 
+
 <h1 align="center">
+	<p align="center">
+  <img src="https://img.shields.io/badge/mac%20os-000000?style=for-the-badge&logo=apple&logoColor=white" style="margin: 0 6px;">
+    <a href="https://apps.apple.com/it/app/removethatbg/id6755720387?l=en-GB&mt=12">
+    <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" height="28" style="margin: 0 6px;">
+  </a>
+  <img src="https://img.shields.io/badge/swift-orange?style=for-the-badge&logo=swift&logoColor=white" style="margin: 0 6px;">
+</p>
 <img src="https://img.shields.io/static/v1?label=%F0%9F%8C%9F&message=Is%20Useful&style=flat&color=BC4E99" alt="Star Badge"/>
 <img src="https://img.shields.io/static/v1?label=%F0%9F%8E%A8&message=High%20Quality&style=flat&color=6A5ACD" alt="High Quality Badge"/>
 <img src="https://img.shields.io/static/v1?label=%F0%9F%96%B1%EF%B8%8F&message=Drag%20&%20Drop&style=flat&color=20B2AA" alt="Drag and Drop Badge"/>
@@ -31,14 +39,34 @@ Have fun!!
 
 ![Demo Video](/Video/screen.gif)
 
-<p align="center">
-  <a href="https://github.com/pietrosaveri/RemoveThatBG/releases/download/1.0/RemoveThatBG.dmg">
-    <img src="https://img.shields.io/badge/Download%20here!-blue?style=for-the-badge" width="350">
-  </a>
-</p>
 
 <div align="center">
-(Not a scam)
+
+### Download RemoveThatBG
+
+<div style="display: inline-block; margin-right: 24px; vertical-align: top;">
+
+**Original version (Python backend)**
+
+<a href="https://github.com/pietrosaveri/RemoveThatBG/releases/download/1.0/RemoveThatBG.dmg">
+  <img src="https://img.shields.io/badge/Download%20DMG-blue?style=for-the-badge" width="320" />
+</a>
+
+<br>
+<sub>(Not a scam)</sub>
+
+</div>
+
+<div style="display: inline-block; vertical-align: top;">
+
+**Mac App Store version**
+
+<a href="https://apps.apple.com/it/app/removethatbg/id6755720387?l=en-GB&mt=12">
+  <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" height="60" style="margin: 0 6px;">
+</a>
+
+</div>
+
 </div>
 
 
@@ -110,7 +138,7 @@ There a 2 main branches:
 
 - **main:** This is the original app, built with a Python backend and using [rembg](https://github.com/danielgatis/rembg). It supports multiple specialized local models and can run fully offline. Truly amazing, created by my own original mind. (this version is only avaible here on github in the releases section)
 
-- **appleAPI:** This is the App Store friendly version. It can be sandboxed, doesn’t rely on a Python backend, and instead uses Apple’s official API. I know, It's sadder, less customizable and feature-rich, kinda mainstream, but hey i can sell it on the App Store (please support me)
+- **appleAPI:** This is the App Store friendly version. It can be sandboxed, doesn’t rely on a Python backend, and instead uses Apple’s official API. I know, It's sadder, less customizable and feature-rich, kinda mainstream, but hey i can sell it on the App Store (please support me) => [DOWLOAD HERE FROM APPSTORE!!](https://apps.apple.com/it/app/removethatbg/id6755720387?l=en-GB&mt=12)
 
 ---
 # 🙏 Credits & Thanks
